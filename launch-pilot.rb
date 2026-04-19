@@ -5,21 +5,21 @@
 class LaunchPilot < Formula
   desc "Visual control console for macOS launchd services"
   homepage "https://github.com/A404coder/launch-pilot"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/A404coder/launch-pilot/releases/download/v0.3.0/launch-pilot_0.3.0_darwin_amd64.tar.gz"
-    sha256 "06c70d13c36e7e7f47df17c25eb0de3b4a8beaf2f4e875d2c099f85e035741b2"
+    url "https://github.com/A404coder/launch-pilot/releases/download/v0.3.1/launch-pilot_0.3.1_darwin_amd64.tar.gz"
+    sha256 "4f64bd46b26d6f66dada54417c72d3995d0e1c2b0dcbeebcba0c3f08f4b5a5b2"
 
     define_method(:install) do
       bin.install "launch-pilot"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/A404coder/launch-pilot/releases/download/v0.3.0/launch-pilot_0.3.0_darwin_arm64.tar.gz"
-    sha256 "c2048ce567ab8f2d87cee46ce2eaa0d312ae0642e3510efe871dfbc2d3424236"
+    url "https://github.com/A404coder/launch-pilot/releases/download/v0.3.1/launch-pilot_0.3.1_darwin_arm64.tar.gz"
+    sha256 "46aa4b1bba6b1b03285a7268e9ec47340ebcde732fdf828ea6882c02ef9ccc4f"
 
     define_method(:install) do
       bin.install "launch-pilot"
